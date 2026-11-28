@@ -192,6 +192,10 @@
       "count": 3,
       "last_scorer": "khimik"
     },
+    "https://фхмо.рф/matches/m_38237/": {
+      "count": 1,
+      "last_scorer": "khimik"
+    },
     "https://фхмо.рф/matches/m_38292/": {
       "count": 0,
       "last_scorer": "opponent"
@@ -553,6 +557,7 @@
     "m_38227:start",
     "m_38228:score:4:3",
     "m_38229:score:15:7",
+    "m_38237:score:0:1",
     "m_38292:score:1:10",
     "m_38292:score:1:11",
     "m_38292:score:1:2",
@@ -580,6 +585,7 @@
     "m_38311:score:4:3",
     "m_38316:score:1:5",
     "m_38322:score:6:3",
+    "m_38322:score:9:5",
     "m_38422:score:1:0",
     "m_38422:score:2:0",
     "m_38422:score:2:1",
@@ -2064,7 +2070,7 @@
     "date_time": "28.11.2026 12:00",
     "group": "Первая группа",
     "home": "Драгуны Можайск",
-    "score": "0:0",
+    "score": "0:1",
     "status": "⏱ Матч идёт",
     "url": "https://фхмо.рф/matches/m_38237/"
   },
@@ -2144,8 +2150,8 @@
     "date_time": "28.11.2026 11:00",
     "group": "Первая группа",
     "home": "Красная Машина Юниор Красногорск",
-    "score": "6:3",
-    "status": "⏱ Матч идёт",
+    "score": "9:5",
+    "status": "🏁 Матч завершён",
     "url": "https://фхмо.рф/matches/m_38322/"
   },
   "https://фхмо.рф/matches/m_38326/": {
