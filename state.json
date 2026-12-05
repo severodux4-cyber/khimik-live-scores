@@ -220,6 +220,10 @@
       "count": 10,
       "last_scorer": "khimik"
     },
+    "https://фхмо.рф/matches/m_38326/": {
+      "count": 0,
+      "last_scorer": "opponent"
+    },
     "https://фхмо.рф/matches/m_38422/": {
       "count": 0,
       "last_scorer": "opponent"
@@ -633,6 +637,9 @@
     "m_38322:score:6:3",
     "m_38322:score:9:5",
     "m_38326:score:3:1",
+    "m_38326:score:4:1",
+    "m_38326:score:5:1",
+    "m_38326:score:6:1",
     "m_38422:score:1:0",
     "m_38422:score:2:0",
     "m_38422:score:2:1",
@@ -2359,8 +2366,8 @@
     "date_time": "05.12.2026 17:15",
     "group": "Первая группа",
     "home": "Академия Петрова Красногорск",
-    "score": "3:1",
-    "status": "⏱ Матч идёт",
+    "score": "6:1",
+    "status": "🏁 Матч завершён",
     "url": "https://фхмо.рф/matches/m_38326/"
   },
   "https://фхмо.рф/matches/m_38331/": {
