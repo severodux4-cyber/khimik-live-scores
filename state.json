@@ -84,6 +84,10 @@
       "count": 0,
       "last_scorer": "opponent"
     },
+    "https://фхмо.рф/matches/m_37631/": {
+      "count": 1,
+      "last_scorer": "khimik"
+    },
     "https://фхмо.рф/matches/m_37696/": {
       "count": 1,
       "last_scorer": "khimik"
@@ -133,7 +137,7 @@
       "last_scorer": "khimik"
     },
     "https://фхмо.рф/matches/m_37829/": {
-      "count": 9,
+      "count": 10,
       "last_scorer": "khimik"
     },
     "https://фхмо.рф/matches/m_37952/": {
@@ -415,6 +419,7 @@
     "m_37626:score:4:8",
     "m_37628:score:8:1",
     "m_37631:score:1:2",
+    "m_37631:score:1:3",
     "m_37696:score:2:2",
     "m_37696:score:3:2",
     "m_37696:start",
@@ -477,6 +482,7 @@
     "m_37814:score:0:2",
     "m_37818:score:7:2",
     "m_37823:score:4:5",
+    "m_37829:score:10:0",
     "m_37829:score:1:0",
     "m_37829:score:2:0",
     "m_37829:score:3:0",
@@ -739,7 +745,8 @@
     "m_38631:score:4:10",
     "m_38635:score:1:14",
     "m_38640:score:3:11",
-    "m_38646:score:1:1"
+    "m_38646:score:1:1",
+    "m_38646:score:3:4"
   ],
   "https://фхмо.рф/matches/m_36618/": {
     "age": "2010",
@@ -1347,8 +1354,8 @@
     "date_time": "20.12.2026 14:15",
     "group": "Первая группа",
     "home": "Армада Одинцово",
-    "score": "1:2",
-    "status": "⏱ Матч идёт",
+    "score": "1:3",
+    "status": "🏁 Матч завершён",
     "url": "https://фхмо.рф/matches/m_37631/"
   },
   "https://фхмо.рф/matches/m_37635/": {
@@ -1637,8 +1644,8 @@
     "date_time": "20.12.2026 14:15",
     "group": "Первая группа",
     "home": "Химик Воскресенск",
-    "score": "9:0",
-    "status": "⏱ Матч идёт",
+    "score": "10:0",
+    "status": "🏁 Матч завершён",
     "url": "https://фхмо.рф/matches/m_37829/"
   },
   "https://фхмо.рф/matches/m_37833/": {
@@ -2817,8 +2824,8 @@
     "date_time": "20.12.2026 14:45",
     "group": "Первая группа",
     "home": "Кристалл Электросталь",
-    "score": "1:1",
-    "status": "⏱ Матч идёт",
+    "score": "3:4",
+    "status": "🏁 Матч завершён",
     "url": "https://фхмо.рф/matches/m_38646/"
   },
   "https://фхмо.рф/matches/m_38650/": {
